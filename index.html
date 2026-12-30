@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f3d5e" />
+  <title>Edmund Boakye Appiah — Technology, Data, AI, Research &amp; Education</title>
+  <meta name="description" content="Personal website and comprehensive profile of Edmund Boakye Appiah — IT Business Analyst, Lead Data Analyst, QA Lead, AI/RAG Developer, Software Engineer, Researcher, and Mathematics & Computing Educator." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* ---------- Azo Sans (self-hosted) ----------
+       Put your licensed web font files in a "fonts" folder next to index.html:
+       fonts/AzoSans-Light.woff2, AzoSans-Regular.woff2, AzoSans-Medium.woff2, AzoSans-Bold.woff2
+       (.woff copies are optional fallbacks). */
+    @font-face { font-family: 'Azo Sans'; font-weight: 300; font-style: normal; font-display: swap;
+      src: local('Azo Sans Light'), local('AzoSans-Light'), url('fonts/AzoSans-Light.woff2') format('woff2'), url('fonts/AzoSans-Light.woff') format('woff'); }
+    @font-face { font-family: 'Azo Sans'; font-weight: 400; font-style: normal; font-display: swap;
+      src: local('Azo Sans Regular'), local('AzoSans-Regular'), url('fonts/AzoSans-Regular.woff2') format('woff2'), url('fonts/AzoSans-Regular.woff') format('woff'); }
+    @font-face { font-family: 'Azo Sans'; font-weight: 500; font-style: normal; font-display: swap;
+      src: local('Azo Sans Medium'), local('AzoSans-Medium'), url('fonts/AzoSans-Medium.woff2') format('woff2'), url('fonts/AzoSans-Medium.woff') format('woff'); }
+    @font-face { font-family: 'Azo Sans'; font-weight: 600 700; font-style: normal; font-display: swap;
+      src: local('Azo Sans Bold'), local('AzoSans-Bold'), url('fonts/AzoSans-Bold.woff2') format('woff2'), url('fonts/AzoSans-Bold.woff') format('woff'); }
+
+    :root {
+      --font-sans: 'Azo Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --surface-alt: #f4f4f6;
+      --text: #111111;
+      --muted: #52525b;
+      --subtle: #71717a;
+      --border: #e4e4e7;
+      --accent: #0f3d5e;
+      --accent-soft: rgba(15, 61, 94, 0.08);
+      --max-w: 840px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0a0c;
+        --surface: #121215;
+        --surface-alt: #18181c;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --subtle: #71717a;
+        --border: #27272a;
+        --accent: #7ab8e8;
+        --accent-soft: rgba(122, 184, 232, 0.12);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 15px;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 1.25rem;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2.75rem 0 5rem;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 3.25rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .nav-brand {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.15rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-size: 0.84rem;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero */
+    header {
+      margin-bottom: 3.75rem;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2.5rem;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .profile-pic {
+      width: 164px;
+      height: 164px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 1.5rem;
+      }
+
+      .profile-pic {
+        width: 118px;
+        height: 118px;
+      }
+    }
+
+    h1 {
+      font-size: clamp(1.95rem, 4.2vw, 2.55rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 0.6rem;
+    }
+
+    .tagline {
+      font-size: 1.02rem;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+      font-weight: 500;
+    }
+
+    .bio {
+      color: var(--text);
+      margin-bottom: 1.1rem;
+      font-size: 0.96rem;
+    }
+
+    .bio-secondary {
+      color: var(--muted);
+      margin-bottom: 1.6rem;
+      font-size: 0.92rem;
+    }
+
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.1rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      align-items: center;
+    }
+
+    .links-row a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 1px;
+      transition: border-color 0.15s ease;
+    }
+
+    .links-row a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 4rem;
+      scroll-margin-top: 2rem;
+    }
+
+    h2 {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--subtle);
+      margin-bottom: 1.6rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3.sub-heading {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 1.75rem 0 0.85rem;
+    }
+
+    .section-intro {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      max-width: 72ch;
+    }
+
+    /* Pillars / What I Do Grid */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .pillar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.25rem 1.35rem;
+    }
+
+    .pillar-card h3 {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.45rem;
+    }
+
+    .pillar-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* Experience & Education List */
+    .item {
+      margin-bottom: 2.35rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.2rem;
+    }
+
+    .item-title {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .item-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--subtle);
+      white-space: nowrap;
+    }
+
+    .item-sub {
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-bottom: 0.65rem;
+      font-weight: 500;
+    }
+
+    .item-desc {
+      font-size: 0.91rem;
+      color: var(--muted);
+      padding-left: 1.15rem;
+    }
+
+    .item-desc li {
+      margin-bottom: 0.42rem;
+    }
+
+    .item-desc strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .coursework {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 0.5rem;
+      background: var(--surface-alt);
+      padding: 0.75rem 0.95rem;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+
+    .coursework strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+
+    @media (min-width: 640px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.25rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: border-color 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: var(--subtle);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+
+    .card-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .card-year {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--subtle);
+      white-space: nowrap;
+    }
+
+    .card p {
+      font-size: 0.87rem;
+      color: var(--muted);
+      line-height: 1.6;
+      flex-grow: 1;
+    }
+
+    .card-meta {
+      font-size: 0.8rem;
+      color: var(--subtle);
+      font-style: italic;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.25rem;
+    }
+
+    .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 0.14rem 0.45rem;
+      border-radius: 3px;
+    }
+
+    /* Research Interests Chips */
+    .interests-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .interests-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .interest-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem 1.1rem;
+    }
+
+    .interest-box h4 {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text);
+      margin-bottom: 0.55rem;
+    }
+
+    .interest-box ul {
+      list-style: none;
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+    }
+
+    /* Skills Table */
+    .skills-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.9rem;
+    }
+
+    @media (min-width: 620px) {
+      .skills-list {
+        grid-template-columns: 185px 1fr;
+        gap: 0.85rem 1.5rem;
+        align-items: baseline;
+      }
+    }
+
+    .skill-group {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .skill-items {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Compact list */
+    .simple-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .simple-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .simple-list strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* Referees Grid */
+    .ref-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 620px) {
+      .ref-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .ref-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem 1.15rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .ref-card strong {
+      display: block;
+      color: var(--text);
+      font-size: 0.92rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .ref-card a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--subtle);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+    }
+    /* ---------- Refinements (minimal, same theme) ---------- */
+    ::selection { background: var(--accent-soft); color: var(--text); }
+    html { -webkit-text-size-adjust: 100%; }
+    body { font-weight: 400; text-rendering: optimizeLegibility; }
+    h1, h3, .item-title, .card-title { font-weight: 700; }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 0.5rem;
+      background: var(--accent); color: var(--bg); padding: 0.5rem 0.8rem; border-radius: 6px;
+      font-size: 0.85rem; text-decoration: none; z-index: 100;
+    }
+    .skip-link:focus { left: 0.75rem; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+    /* Sticky, quiet navigation */
+    nav {
+      position: sticky; top: 0; z-index: 20;
+      padding: 1rem 0;
+      margin-bottom: 3rem;
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      -webkit-backdrop-filter: saturate(140%) blur(10px);
+      backdrop-filter: saturate(140%) blur(10px);
+    }
+    .nav-links a { position: relative; padding-bottom: 2px; }
+    .nav-links a::after {
+      content: ""; position: absolute; left: 0; bottom: -2px; width: 100%; height: 1px;
+      background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.2s ease;
+    }
+    .nav-links a:hover::after, .nav-links a:focus-visible::after { transform: scaleX(1); }
+    section { scroll-margin-top: 5rem; }
+
+    /* Hero */
+    h1 { letter-spacing: -0.035em; }
+    .tagline { letter-spacing: 0.005em; }
+    .profile-pic {
+      width: 176px; height: 176px;
+      border: 1px solid var(--border);
+      box-shadow: 0 0 0 7px var(--accent-soft), 0 14px 30px -18px rgba(15, 61, 94, 0.45);
+    }
+    @media (max-width: 640px) { .profile-pic { width: 124px; height: 124px; box-shadow: 0 0 0 5px var(--accent-soft); } }
+    .links-row a { border-bottom-color: var(--border); }
+    .links-row a:hover { border-bottom-color: var(--accent); }
+
+    /* Section headings: short accent bar */
+    h2 { display: flex; align-items: center; gap: 0.7rem; }
+    h2::before { content: ""; width: 1.35rem; height: 2px; background: var(--accent); flex-shrink: 0; }
+
+    /* Timeline-style items */
+    .item {
+      position: relative;
+      padding: 0 0 0.25rem 1.35rem;
+      margin-bottom: 2.2rem;
+      border-bottom: none;
+      border-left: 1px solid var(--border);
+    }
+    .item:last-child { padding-bottom: 0; }
+    .item::before {
+      content: ""; position: absolute; left: -4px; top: 0.6rem;
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--bg); border: 1.5px solid var(--accent);
+    }
+    .item:first-of-type::before { background: var(--accent); }
+    .item-desc { padding-left: 1.1rem; }
+    .item-desc li::marker { color: var(--accent); }
+
+    /* Cards */
+    .pillar-card, .card, .interest-box, .ref-card {
+      border-radius: 10px;
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .pillar-card { border-top: 2px solid var(--accent-soft); }
+    .pillar-card:hover, .card:hover, .ref-card:hover {
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -18px rgba(15, 61, 94, 0.5);
+    }
+    .tag { border-radius: 999px; background: var(--accent-soft); border-color: transparent; color: var(--accent); padding: 0.15rem 0.6rem; }
+    .coursework { border-radius: 8px; }
+    .skill-group { color: var(--accent); }
+    .simple-list li { padding: 0.15rem 0; }
+
+    @media (max-width: 640px) { nav { position: static; backdrop-filter: none; -webkit-backdrop-filter: none; } }
+    footer { margin-top: 1rem; }
+
+    /* Gentle reveal (only when JS is on) */
+    html.js .reveal { opacity: 0; transform: translateY(10px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    html.js .reveal.is-visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      html.js .reveal { opacity: 1; transform: none; transition: none; }
+      .pillar-card:hover, .card:hover, .ref-card:hover { transform: none; }
+    }
+
+    /* Print */
+    @media print {
+      nav, .skip-link { display: none; }
+      body { padding: 0; background: #fff; color: #000; }
+      .container { padding: 0; }
+      .pillar-card, .card, .ref-card { box-shadow: none; break-inside: avoid; }
+      .item { break-inside: avoid; }
+      html.js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="container">
+    <nav>
+      <a href="#" class="nav-brand">ebappy.github.io</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="hero">
+        <div class="hero-text">
+          <h1>Edmund Boakye Appiah</h1>
+          <p class="tagline">IT Business Analyst &middot; Lead Data Analyst &amp; QA Lead &middot; AI &amp; Software Developer &middot; Researcher &middot; Educator</p>
+          <p class="bio">
+            I am a multidisciplinary technologist, data and quality-assurance specialist, software engineer, researcher, and licensed educator based in Dodowa, Ghana. With First Class Honours degrees in both Computer Science (GIMPA) and Basic Education (University of Cape Coast), plus ISC2 Certified in Cybersecurity (CC) and Google Data Analytics credentials, I work at the intersection of <strong>data engineering, business analysis, applied artificial intelligence, secure web platforms, and mathematics &amp; computing education</strong>.
+          </p>
+          <p class="bio-secondary">
+            From architecting donor-funded multi-sector customer-service benchmarking pipelines across West Africa to building retrieval-augmented generation (RAG) systems, full-stack web applications, and data-driven school infrastructures, my focus is turning complex real-world problems into reliable, accessible, and measurable systems.
+          </p>
+          <div class="links-row">
+            <a href="mailto:appedmund@gmail.com">appedmund@gmail.com</a>
+            <a href="https://github.com/EBAppy" target="_blank" rel="noopener">github.com/EBAppy</a>
+            <a href="https://www.linkedin.com/in/ebappy" target="_blank" rel="noopener">linkedin.com/in/ebappy</a>
+            <span style="color: var(--subtle);">Dodowa, Greater Accra, Ghana</span>
+          </div>
+        </div>
+        <img src="edmund-boakye-appiah.jpg" alt="Portrait of Edmund Boakye Appiah" class="profile-pic" width="176" height="176" fetchpriority="high" decoding="async" data-exts="jpeg,png,webp" />
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>What I Do</h2>
+      <p class="section-intro">
+        Rather than confining my work to a single title or toolset, I operate across six complementary domains—connecting business strategy, rigorous data science, software engineering, cybersecurity, academic research, and human capacity building.
+      </p>
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <h3>Data Analytics, BI &amp; Quality Assurance</h3>
+          <p>End-to-end analytics pipeline design, automated Python/SQL validation gates, KPI and indicator reconciliation, Power BI dashboard engineering (DAX, Power Query, row-level security, drill-through reporting), Excel VBA automation, and donor-ready reporting with strict null-vs-zero and exception-handling standards.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>IT Business Analysis &amp; Delivery</h3>
+          <p>Stakeholder workshops, requirements elicitation, functional specifications, user stories and acceptance criteria, business rules and eligibility logic, process modeling, REST API testing (Postman), UAT leadership, defect triage, vendor coordination, and Agile/SDLC delivery.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>AI, RAG Systems &amp; Computer Vision</h3>
+          <p>Design, evaluation, and hallucination/accuracy QA for Retrieval-Augmented Generation (RAG) knowledge platforms, offline local AI deployments for low-connectivity environments, and deep-learning computer vision applications such as real-time YOLOv8 Automatic License Plate Recognition (ALPR).</p>
+        </div>
+        <div class="pillar-card">
+          <h3>Full-Stack Web, Security &amp; IT Infrastructure</h3>
+          <p>Custom web applications and Progressive Web Apps (Java/Spring, React/Vite, Angular, TypeScript, Firebase, Cloudflare), role-based access control (Google IAM, reCAPTCHA, Firebase App Check), domain and Google Workspace administration, VoIP installation, and root-cause IT support.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>Monitoring, Evaluation &amp; Training</h3>
+          <p>Capacity building and technical coaching for researchers, health professionals, and educators. I design reusable M&amp;E tools in Power BI and Excel, facilitate workshops on KPI validation and logframe checks, and turn technical workflows into clear, maintainable SOPs.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>Teaching, Curriculum &amp; Empirical Research</h3>
+          <p>Over eight years teaching Mathematics and Computing (Grades 6–12) plus tertiary tutoring in Calculus, Discrete Math, Operations Research, and Numerical Methods. Experienced in curriculum/assessment authoring (NaCCA), action research, design science research, and quantitative data collection.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Professional Experience</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Lead Data Analyst, QA Lead, AI Developer &amp; Data QA Specialist (RAG), M&amp;E Trainer &amp; QA Consultant</span>
+          <span class="item-date">2022 – Present</span>
+        </div>
+        <div class="item-sub">Apercu Consulting &middot; Accra, Ghana / Remote</div>
+        <ul class="item-desc">
+          <li><strong>Benchmarking &amp; Business Analysis:</strong> Elicit stakeholder reporting requirements and translate donor and sector needs into KPI scorecards, validation rules, and executive Power BI dashboards for the Ghana Customer Service Index (GCSI) and Nigeria Customer Service Index (NCSI) benchmarking programmes.</li>
+          <li><strong>End-to-End QA &amp; UAT Sign-Off:</strong> Define test plans, execute functional, regression, and integration checks, enforce null-vs-zero baseline and KPI-vs-sentiment reconciliation gates, and validate donor-facing exports prior to publication.</li>
+          <li><strong>Automated Data-Validation Pipelines:</strong> Designed and deployed Python/SQL validation pipelines (leveraging Pandas and Great Expectations concepts) covering 30,000+ records, sustaining 99.7% data accuracy and reducing manual QA effort by more than 60%.</li>
+          <li><strong>AI &amp; RAG Platform QA:</strong> Define accuracy thresholds, evaluation criteria, hallucination checks, and QA workflows for Retrieval-Augmented Generation (RAG) platforms supporting fact-checking and scientific research access. Partner with Council for Scientific and Industrial Research (CSIR-INSTI) stakeholders to analyze data-accessibility requirements, resolve retrieval gaps, and deliver structured educator training.</li>
+          <li><strong>M&amp;E Capacity Building:</strong> Facilitate workshops and coach 100+ researchers and health professionals in KPI validation, indicator logic, and results-framework quality checks; design and QA-test reusable Power BI and Excel M&amp;E tools.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">IT &amp; Technology Consultant (Part-Time)</span>
+          <span class="item-date">2024 – Present</span>
+        </div>
+        <div class="item-sub">Run Duties &middot; Remote / Ghana</div>
+        <ul class="item-desc">
+          <li><strong>Scoping &amp; Requirements:</strong> Gather business requirements and conduct technical research to scope client web and application development, data analytics, cloud architecture, and IT infrastructure engagements—including <em>theelevateinstitute.org</em>.</li>
+          <li><strong>Full-Stack Delivery &amp; Security:</strong> Deliver end-to-end web/application development, analytics reporting, IT support, and VoIP system installations—aligning technical solutions with client operational needs, maker-checker workflows, role-based access controls, and secure Firebase / Google IAM / Cloudflare deployments.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Mathematics &amp; Computing Teacher, IT Coordinator</span>
+          <span class="item-date">Sep 2025 – Present</span>
+        </div>
+        <div class="item-sub">Ghanata Senior High School (Ghana Education Service) &middot; Dodowa, Shai Osudoku District, Ghana</div>
+        <ul class="item-desc">
+          <li><strong>Digital Infrastructure &amp; Web Launch:</strong> Assessed institutional digital needs, authored requirements, and coordinated external vendors (Google, NCA) to register the <em>ghanata.edu.gh</em> domain, configure Cloudflare DNS/SSL with Firebase Hosting, and launch the official school website.</li>
+          <li><strong>Google Workspace &amp; Online Learning:</strong> Administer institutional Google Workspace for Education Fundamentals (provisioned for 1,500+ students) and translated Government of Ghana online-learning mandates into an operational vacation-class learning portal.</li>
+          <li><strong>Systems Development &amp; Offline AI:</strong> Leading requirements gathering and iterative development for a school timetable and student registration support system serving 170–200+ teachers and 3,000–5,000+ students; developing an offline RAG system tailored for low-connectivity teaching and learning.</li>
+          <li><strong>Instruction &amp; Assessment Analytics:</strong> Teach Mathematics and Computing (Grades 10–12) using explicit instruction, worked examples, and computational problem-solving; automate student grading, roster updates, and departmental reporting workflows in Python and Excel.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">IT Support Specialist</span>
+          <span class="item-date">2021 – 2023</span>
+        </div>
+        <div class="item-sub">Sotech Network and Security Systems &middot; Accra, Ghana</div>
+        <ul class="item-desc">
+          <li>Led a 3–7 person IT support team to diagnose root causes across hardware, networking, and security issues, streamline incident-handling workflows, and document standard operating procedures—reducing ticket resolution time by 25% and operational errors by 30% while sustaining 95% CSAT.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Mathematics &amp; Computing Teacher</span>
+          <span class="item-date">Sep 2017 – Sep 2025</span>
+        </div>
+        <div class="item-sub">Accra College of Education Demonstration School (GES) &middot; Accra, Ghana</div>
+        <ul class="item-desc">
+          <li>Taught Mathematics and Computing across Grades 6–9 (number, Algebra, Geometry, Statistics, Probability, and computational thinking), using differentiated instruction and formative/summative assessment to sustain high conceptual mastery.</li>
+          <li>Built and tested Excel and Python learner-performance dashboards for 1,500+ learners, contributing to measurable improvements in academic outcomes and targeted remediation planning.</li>
+          <li>Collaborated in teams of up to seven teachers supporting learners facing challenges in Mathematics, Science, and English, and contributed requirements and testing support to a student-attendance Progressive Web App for reporting and parent communication.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Curriculum Support Material Developer</span>
+          <span class="item-date">Sep 2019 – Jan 2020</span>
+        </div>
+        <div class="item-sub">National Council for Curriculum and Assessment (NaCCA) &middot; Accra, Ghana</div>
+        <ul class="item-desc">
+          <li>Developed standards-aligned assessment items and curriculum-support materials for Ghana’s national pre-tertiary standards-based curriculum, designing tasks for knowledge, application, and multi-step reasoning and supporting teacher training on effective material use.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Mathematics &amp; Computing Teacher</span>
+          <span class="item-date">Sep 2015 – Sep 2017</span>
+        </div>
+        <div class="item-sub">Anyamam Community Junior High School (GES) &middot; Greater Accra, Ghana</div>
+        <ul class="item-desc">
+          <li>Delivered differentiated Computing and Mathematics instruction with continuous formative and summative evaluation, while serving as Staff Secretary—recording staff meeting minutes and managing official correspondence between the school and district management.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects &amp; Technical Portfolio</h2>
+      <p class="section-intro">
+        A cross-section of production systems, benchmarking dashboards, full-stack web apps, applied AI dissertations, and foundational computer science tools built across industry, consulting, education, and academia.
+      </p>
+      <div class="projects-grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">NCSI &amp; GCSI Analytics &amp; QA</span>
+            <span class="card-year">2022–Present</span>
+          </div>
+          <p>End-to-end Power BI benchmarking dashboards and automated Python/SQL validation covering 12 sectors, 20 subsectors, 1.17K organizations, and 16.21K valid responses across 37 states (NCSI). Analyzes digital vs. traditional channels, YoY trends, customer advocacy, and banking vs. fintech insights (Trust 85% and Processes &amp; Procedures 75% as top Finance priorities; Fintech 64% positive sentiment vs. Banking 50%).</p>
+          <div class="tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">DAX</span>
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">QA</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">Ghanata SHS Examination Dashboard</span>
+            <span class="card-year">2025–Present</span>
+          </div>
+          <p>Multi-page Power BI reporting suite analyzing 4,185 candidates (2022–2025) with rule-based university qualification logic (core + elective thresholds), aggregate-band distribution, root-cause failure analysis (e.g., Failed Mathematics: 2,551), gender-gap views, drill-through Student Summary reporting, and exception handling for Pending, Withheld, and Absent entries.</p>
+          <div class="tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">Power Query</span>
+            <span class="tag">Excel</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">The Elevate Institute Admissions</span>
+            <span class="card-year">2026</span>
+          </div>
+          <p>Full-stack React/Vite &amp; Firebase admissions management system (<em>theelevateinstitute.org</em>, via Run Duties) featuring online applications, manual staff payment verification (maker-checker style approval workflow), and role-based Super Administrator access secured via Google IAM, reCAPTCHA, and Firebase App Check.</p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">Vite</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">IAM</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">Smart Police: AI ALPR System</span>
+            <span class="card-year">2023</span>
+          </div>
+          <p>Final-year BSc dissertation project at GIMPA. Real-time Automatic License Plate Recognition (ALPR) and vehicle diagnostics web system built to support road safety and law enforcement in Ghana using YOLOv8, Python, and Flask, evaluated at 85%+ precision and recall.</p>
+          <span class="card-meta">Supervisors: Dr Emmanuel S. Adabor &amp; Stephen K. Osei Owusu</span>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">YOLOv8</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Computer Vision</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">RESTful Library Management System</span>
+            <span class="card-year">2021</span>
+          </div>
+          <p>Primary full-stack developer for a web-based library management application featuring RESTful API endpoints, relational database modeling, validation logic, and a responsive front-end interface.</p>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">Spring</span>
+            <span class="tag">React</span>
+            <span class="tag">REST API</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-title">Numerical, Graphics &amp; Utility Tools</span>
+            <span class="card-year">2022</span>
+          </div>
+          <p>Standalone Java applications developed as sole author: a <strong>Secant Method</strong> numerical root-finder, a <strong>Decimal-to-Binary</strong> floating-point converter, and a detailed <strong>Java2D</strong> architectural scenery drawing.</p>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">Java2D</span>
+            <span class="tag">Numerical Analysis</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research, Teaching Assistance &amp; Academic Work</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Research Assistant &mdash; Mathematics Education Co-Creation Project</span>
+          <span class="item-date">Feb 2024 – Aug 2024</span>
+        </div>
+        <div class="item-sub">University of Ghana &amp; KTH Royal Institute of Technology (Funded by Bill &amp; Melinda Gates Foundation via RTI)</div>
+        <ul class="item-desc">
+          <li>Supported the study <em>&ldquo;Improving Pupils&rsquo; Problem-solving Competencies and Mathematical Mindset through Co-Creation&rdquo;</em> led by Prof. Ernest Ampadu (PI, KTH), Dr Millicent Narh-Kert (UG), and Dr Rita Yeboah (UG).</li>
+          <li>Conducted field data collection at Agomeda Basic School (Dodowa), recorded and quantitatively analyzed learner-performance data, and produced structured progress reports for the research team.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Teaching Assistant &mdash; Mathematics</span>
+          <span class="item-date">2023 – 2025</span>
+        </div>
+        <div class="item-sub">Accra College of Education &middot; Accra, Ghana (Volunteer)</div>
+        <ul class="item-desc">
+          <li>Conducted tutorials for teacher-trainees in Statistics, Algebra, Calculus, and Discrete Mathematics, strengthening subject mastery, mathematical notation, solution structure, and learner-centred lesson planning.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Teaching Assistant &mdash; Operations Research &amp; Numerical Methods</span>
+          <span class="item-date">2022 – 2023</span>
+        </div>
+        <div class="item-sub">Ghana Institute of Management and Public Administration (GIMPA) &middot; Accra, Ghana (Part-Time)</div>
+        <ul class="item-desc">
+          <li>Led undergraduate tutorials in Linear Programming, optimization, Decision Analysis, root-finding, interpolation, and numerical integration; developed and reviewed applied problem sets.</li>
+        </ul>
+      </div>
+
+      <h3 class="sub-heading">Selected Dissertations &amp; Research Papers</h3>
+      <ul class="simple-list">
+        <li><span><strong>BSc Dissertation (2023):</strong> AI-Based Surveillance &amp; Automatic License Plate Recognition Systems for Vehicle-Related Incidents and Traffic Violations in Ghana (GIMPA).</span></li>
+        <li><span><strong>IT Research Methods Paper (2021):</strong> <em>Technological Imperatives for National Security: A Comprehensive Review of Facial Recognition, Surveillance, and Policing Technology in Ghana</em> (GIMPA).</span></li>
+        <li><span><strong>Diploma in Education Dissertation (2015):</strong> <em>Using Edmund&rsquo;s Circuit Board to Teach Basic Eight Pupils of Dodowa Presby Basic &lsquo;B&rsquo; the Concept of Electronic Circuits</em> — randomized control/experimental pre-test/post-test study (UCC / ACCE).</span></li>
+      </ul>
+
+      <h3 class="sub-heading">Research Interests</h3>
+      <div class="interests-grid">
+        <div class="interest-box">
+          <h4>AI &amp; Machine Learning</h4>
+          <ul>
+            <li>Machine &amp; Deep Learning</li>
+            <li>Computer Vision &amp; Scene Understanding</li>
+            <li>Natural Language Processing &amp; RAG</li>
+            <li>Explainable AI (XAI)</li>
+            <li>Reinforcement Learning</li>
+          </ul>
+        </div>
+        <div class="interest-box">
+          <h4>Education &amp; Technology</h4>
+          <ul>
+            <li>Educational Data Mining</li>
+            <li>Adaptive Learning Systems</li>
+            <li>E-Learning &amp; Offline Platforms</li>
+            <li>Gamification in Education</li>
+            <li>EdTech Integration in STEM</li>
+          </ul>
+        </div>
+        <div class="interest-box">
+          <h4>Sociology of Technology</h4>
+          <ul>
+            <li>Social Construction of Technology</li>
+            <li>Technology &amp; Society Interaction</li>
+            <li>Cultural Impacts of Tech</li>
+            <li>Power &amp; Inequality in Tech</li>
+            <li>Ethics of AI &amp; Surveillance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Stack, Competencies &amp; Languages</h2>
+      <div class="skills-list">
+        <span class="skill-group">Business Analysis &amp; Delivery</span>
+        <span class="skill-items">Requirements elicitation &amp; analysis, stakeholder workshops, functional specifications, user stories &amp; acceptance criteria, business rules &amp; eligibility logic, process flows, UAT leadership, defect triage, vendor coordination, Agile/SDLC</span>
+
+        <span class="skill-group">Data, BI &amp; Statistics</span>
+        <span class="skill-items">SQL, Power BI (DAX, Power Query, Row-Level Security, drill-through reporting), Python (Pandas, NumPy, Matplotlib, Seaborn, Plotnine), R, Excel (dynamic formulas, PivotTables, VBA macros), MATLAB, KPI logic &amp; indicator validation</span>
+
+        <span class="skill-group">APIs, QA &amp; Automation</span>
+        <span class="skill-items">REST API testing (Postman), ETL &amp; integration validation, null-vs-zero &amp; KPI reconciliation checks, functional/regression/smoke/UAT testing, Selenium, Great Expectations, pdfplumber, Flask</span>
+
+        <span class="skill-group">Security, IAM &amp; Cloud</span>
+        <span class="skill-items">ISC2 Certified in Cybersecurity (CC), Google IAM, Firebase Hosting &amp; App Check, reCAPTCHA, Cloudflare (DNS, Full Strict SSL/TLS, Page Rules), GitHub workflows, Google Workspace for Education administration</span>
+
+        <span class="skill-group">Software Engineering &amp; AI</span>
+        <span class="skill-items">Java (Spring Boot, JavaFX, Java2D), C, Python, TypeScript, JavaScript, React, Vite, Angular, HTML, CSS, Progressive Web Apps (PWAs), Retrieval-Augmented Generation (RAG), YOLOv8, local Ollama models</span>
+
+        <span class="skill-group">Research &amp; Publishing</span>
+        <span class="skill-items">Design Science Research, Action Research, quantitative &amp; qualitative data collection, academic writing, LaTeX (XeLaTeX / LuaLaTeX), Quarto, R Markdown, technical documentation</span>
+
+        <span class="skill-group">IT Support &amp; Media</span>
+        <span class="skill-items">Hardware &amp; network troubleshooting, SOP authoring, VoIP installation, live multimedia &amp; presentation systems (FreeShow, EasyWorship), portrait/event photography &amp; retouching</span>
+
+        <span class="skill-group">Languages</span>
+        <span class="skill-items">English (Native), Akan / Asante Twi (Native), Ga, Dangme, Ewe</span>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education, Certifications &amp; Honors</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Bachelor of Science in Computer Science &mdash; First Class Honours</span>
+          <span class="item-date">Sep 2019 – Jul 2023</span>
+        </div>
+        <div class="item-sub">Ghana Institute of Management and Public Administration (GIMPA) &middot; CGPA: 3.79 / 4.00</div>
+        <p style="font-size: 0.89rem; color: var(--muted);">
+          <strong>Award:</strong> Best Undergraduate Student, School of Technology (2023 Graduating Class). Authenticated via US course-by-course evaluation as equivalent to a US Bachelor of Science in Computer Science.
+        </p>
+        <div class="coursework">
+          <strong>Selected Coursework:</strong> Data Structures &amp; Algorithms (A+), Software Engineering (A+, 93%), Computer Graphics (A+, 93%), Wireless Networks (A+, 96%), Computer &amp; Information Security (A+, 90%), Electronic Circuits (A+, 90%), Robotics (A+, 89%), Artificial Intelligence (A+), Real-Time &amp; Embedded Systems (A+), Human-Computer Interaction (A+), Compiler Design (A+), Operations Research (A+), Probability &amp; Statistics (A+), Linear Algebra (A+), Discrete Mathematics (A+), Database Systems (A), Systems Analysis &amp; Design, Numerical Methods (A), IT Research Methods (A).
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Diploma in Basic Education &mdash; First Class Honours</span>
+          <span class="item-date">Sep 2012 – Jul 2015</span>
+        </div>
+        <div class="item-sub">University of Cape Coast (Accra College of Education) &middot; Final CGPA: 3.80 / 4.00</div>
+        <p style="font-size: 0.89rem; color: var(--muted);">
+          <strong>Awards:</strong> Best Graduating Student in Trends in Education &amp; Education Management in Ghana; Best Graduating Student in Off-Campus Teaching Practice. Evaluated as equivalent to a US associate&rsquo;s degree in elementary and middle school education.
+        </p>
+        <div class="coursework">
+          <strong>Selected Coursework:</strong> Number &amp; Basic Algebra (A), Geometry &amp; Trigonometry (A), Further Algebra (A), Statistics &amp; Probability (A), Introduction to IT &amp; ICT (A), Methods of Teaching Primary &amp; JHS Mathematics, Assessment &amp; Research in Basic Schools, Child &amp; Adolescent Development (A), Off-Campus Teaching Practice (A).
+        </div>
+      </div>
+
+      <h3 class="sub-heading">Certifications, Licenses &amp; Professional Affiliations</h3>
+      <ul class="simple-list">
+        <li><span><strong>ISC2 Certified in Cybersecurity (CC)</strong></span><span class="item-date">March 2023</span></li>
+        <li><span><strong>Google Data Analytics Professional Certificate</strong> (Coursera)</span><span class="item-date">2022</span></li>
+        <li><span><strong>National Teaching Council (NTC) License</strong> &mdash; Licence No. PT/000919/2015</span><span class="item-date">Valid through 2030</span></li>
+        <li><span><strong>Affiliations:</strong> Ghana National Association of Teachers (GNAT) &middot; Ghana Association of Science Teachers (GAST)</span><span class="item-date">Member</span></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Referees &amp; Contact</h2>
+      <div class="ref-grid">
+        <div class="ref-card">
+          <strong>Dr Emmanuel S. Adabor</strong>
+          HOD, Computer Science Dept.<br />
+          GIMPA, Accra, Ghana<br />
+          <a href="mailto:emmanuelsadabor@gimpa.edu.gh">emmanuelsadabor@gimpa.edu.gh</a><br />
+          +233 50 811 2361
+        </div>
+        <div class="ref-card">
+          <strong>Stephen K. Osei Owusu</strong>
+          Computer Science Dept.<br />
+          GIMPA, Accra, Ghana<br />
+          <a href="mailto:soseiowusu@gimpa.edu.gh">soseiowusu@gimpa.edu.gh</a><br />
+          +233 24 316 8689
+        </div>
+        <div class="ref-card">
+          <strong>Dr Millicent Narh-Kert</strong>
+          Dept. of Teacher Education<br />
+          University of Ghana, Legon<br />
+          <a href="mailto:mnarh-kert@ug.edu.gh">mnarh-kert@ug.edu.gh</a><br />
+          +233 24 421 9215
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Edmund Boakye Appiah</span>
+      <span><a href="mailto:appedmund@gmail.com">appedmund@gmail.com</a> &middot; +233 24 534 7765</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+
+      // Portrait: try other common extensions if .jpg is not found, else hide quietly.
+      var pic = document.querySelector('.profile-pic');
+      if (pic) {
+        var exts = (pic.getAttribute('data-exts') || '').split(',').filter(Boolean);
+        pic.addEventListener('error', function () {
+          var next = exts.shift();
+          if (next) { pic.src = 'edmund-boakye-appiah.' + next; }
+          else { pic.style.display = 'none'; }
+        });
+      }
+
+      // Gentle reveal on scroll
+      var targets = document.querySelectorAll('section, .pillar-card, .card, .item, .ref-card');
+      targets.forEach(function (el) { el.classList.add('reveal'); });
+      if (!('IntersectionObserver' in window)) {
+        targets.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+      targets.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
